@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎀 Kawaii Kitty Corner 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floating-hearts" id="floating-hearts"></div>
+
+  <header class="hero-header">
+    <nav class="navbar">
+      <div class="logo">🎀 KittyLand</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Sweet Treats</a></li>
+        <li><a href="#guestbook">Say Hi!</a></li>
+      </ul>
+    </nav>
+
+    <div class="banner-wrapper">
+      <img src="img/cafe-banner.png" alt="Kawaii Pastel Pink Bow Banner" class="hero-banner" />
+      <div class="hero-overlay">
+        <h1>Welcome to My Kawaii Pink Corner! ✨</h1>
+        <p>Strawberries, pink ribbons, pastel clouds, and endless cuteness ♡</p>
+        <button id="sparkle-btn" class="kawaii-btn">Send Pink Sparkles ✨</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card profile-card">
+      <div class="profile-img-box">
+        <img src="img/kitty-mascot.png" alt="Cute Kawaii Pink Kitty" class="mascot-img" />
+      </div>
+      <div class="profile-info">
+        <span class="badge">🎀 Official Kitty Club 🎀</span>
+        <h2>Hi there, Cutie! ♡</h2>
+        <p>
+          Welcome to my pastel pink digital diary! Whether you love strawberry milk, 
+          lace ribbons, or cozy afternoon tea parties, you are always invited here.
+        </p>
+        <div class="stats-row">
+          <div class="stat-pill">🍓 Fav Drink: Strawberry Milk</div>
+          <div class="stat-pill">🎀 Bow Count: <span id="bow-count">5</span></div>
+        </div>
+        <button id="add-bow-btn" class="kawaii-btn secondary-btn">Give Her Another Bow 🎀</button>
+      </div>
+    </section>
+
+    <section id="gallery" class="card">
+      <h2 class="section-title">🍰 Today's Sweet Moods 🍰</h2>
+      <div class="mood-grid">
+        <div class="mood-item" data-msg="Feeling extra bubbly and sweet today! 🍓">
+          <div class="mood-emoji">🍓</div>
+          <h3>Strawberry Sweet</h3>
+          <p>Click for a cute affirmation!</p>
+        </div>
+        <div class="mood-item" data-msg="Everything looks better with a giant pink ribbon! 🎀">
+          <div class="mood-emoji">🎀</div>
+          <h3>Ribbon Magic</h3>
+          <p>Click for a cute affirmation!</p>
+        </div>
+        <div class="mood-item" data-msg="Take a sip of tea and relax on a fluffy cloud! ☁️">
+          <div class="mood-emoji">🧁</div>
+          <h3>Cafe Cozy</h3>
+          <p>Click for a cute affirmation!</p>
+        </div>
+      </div>
+      <p id="mood-message" class="mood-popup">✨ Click a card above for a sweet message! ✨</p>
+    </section>
+
+    <section id="guestbook" class="card">
+      <h2 class="section-title">💌 Leave a Cute Note 💌</h2>
+      <form id="note-form" class="note-form">
+        <input type="text" id="visitor-name" placeholder="Your cute nickname..." required />
+        <input type="text" id="visitor-note" placeholder="Write something sweet..." required />
+        <button type="submit" class="kawaii-btn">Post Note 💖</button>
+      </form>
+      <ul id="notes-list" class="notes-list">
+        <li><strong>🎀 StrawberryQueen:</strong> Loving the pastel pink vibes here! ♡</li>
+        <li><strong>🍓 BunnyMochi:</strong> So adorable! Stay sparkly ✨</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with 💖, strawberries, and pink bows • 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
